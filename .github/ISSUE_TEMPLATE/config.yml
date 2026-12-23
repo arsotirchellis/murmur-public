@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Download Latest Release (Murmur.dmg)
+    url: https://github.com/arsotirchellis/murmur-public/releases/latest
+    about: Grab the newest signed & notarized build before reporting a bug.
+  - name: Changelog
+    url: https://github.com/arsotirchellis/murmur-public/blob/main/CHANGELOG.md
+    about: See what changed in recent versions of Murmur.

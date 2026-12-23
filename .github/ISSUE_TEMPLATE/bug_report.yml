@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Murmur
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Murmur! Please include your macOS and Murmur versions so we can reproduce the issue quickly.
+  - type: input
+    id: murmur-version
+    attributes:
+      label: Murmur version
+      description: Found in Settings → About (e.g. 0.2.1)
+      placeholder: "0.2.1"
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version & Apple Silicon chip
+      description: e.g. macOS 15.3 on M3 Pro (18 GB RAM)
+      placeholder: "macOS 15.3 · M3 Pro · 18 GB"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Meetings & system audio
+        - Speaker labels (diarization)
+        - Push-to-talk dictation
+        - Thinking Notes / Voice Memos
+        - Rewrite / AI harnesses
+        - Speech models & downloads
+        - Call detection
+        - MCP / Agent access
+        - Install / Permissions / App shell
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: How can we trigger this?
+      placeholder: |
+        1. Open Murmur
+        2. Start a meeting / press ⌥ Space
+        3. ...
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Audio device (e.g. AirPods Pro, built-in mic), speech model in use, screenshots, or console errors (please redact personal recordings).
