@@ -6,7 +6,9 @@
 
 **Quiet, on-device meeting recorder, speaker diarizer, and push-to-talk dictation for macOS.**
 <br />
-It listens, it writes, it stays out of the way — and nothing leaves your Mac.
+It listens, it writes, it stays out of the way — nothing leaves your Mac.
+<br />
+Plug in your own coding harness (Claude Code, Codex, Cursor, Antigravity, or OpenCode) to unlock AI notes, rewrites, and MCP access with no extra subscription.
 
 <p>
   <a href="https://github.com/arsotirchellis/murmur-public/releases/latest">
@@ -37,7 +39,16 @@ It listens, it writes, it stays out of the way — and nothing leaves your Mac.
 
 ## What Murmur does
 
-Murmur is a native macOS app for **Apple Silicon (M1–M4)** built around four quiet voice workflows — all backed by local, GPU-accelerated speech and speaker models running strictly on your Mac.
+Murmur is a native macOS app for **Apple Silicon (M1–M4)** built around four quiet voice workflows — backed by local, GPU-accelerated speech and speaker models running strictly on your Mac, plus **bring-your-own coding harness AI** whenever you want structured notes, cleanup, or rewrites without paying for another AI subscription.
+
+### Plug in your own coding harness to unlock AI capabilities
+- **Bring the agent you already pay for — zero API keys or extra subscriptions:** Out of the box, Murmur records, transcribes, labels speakers, and dictates 100% offline. Plug in any local coding harness installed on your Mac — **Claude Code**, **Codex**, **Cursor**, **Antigravity**, or **OpenCode** — and Murmur detects it automatically using your existing CLI sign-in, with live model, reasoning-effort, and vision discovery (no hardcoded menus, no path hunting).
+- **Unlock AI across every workflow (always on demand, never automatic):**
+  - **Meeting Notes** — turn any speaker-labelled transcript (plus mid-meeting screen snapshots on vision-capable models) into structured summaries, key decisions, and action items.
+  - **Thinking Notes refinement** — reshape rough spoken brain dumps into clean bullets, specs, or drafts while preserving the immutable original.
+  - **AI Dictation cleanup** — context-aware formatting and polish tailored to the app and screen you're dictating into.
+  - **Global Rewrite modes** — highlight text anywhere on macOS and press a shortcut to rewrite, tighten, or translate it in place.
+- **Built-in local MCP server (opt-in):** Flip on Agent Access to expose your meetings (including live transcripts while a call is still happening), thinking notes, and dictations over `127.0.0.1` so your coding agents can read exact recordings on demand via the **Copy for agent** button on every card.
 
 ### Meetings & multi-speaker transcripts
 - **Mic + system audio with zero drivers:** Captures your microphone and remote participants (Zoom, Google Meet, Teams, Slack, FaceTime, browser calls) through a native macOS Core Audio process tap. Works seamlessly with AirPods and Bluetooth headsets — no virtual audio drivers, no Multi-Output Device hacks, and no Screen Recording permission required for audio.
@@ -82,9 +93,7 @@ Choose different models per mode (Meetings, Thinking Notes, Dictation) with tran
 | **Whisper.cpp** (Metal) | `large-v3-turbo`, `large-v3`, `small`, `base`, `tiny` | 99+ languages & custom vocabulary terms |
 | **NVIDIA Nemotron 3** | Diarization Q8 (107 MB) | Local multi-speaker labelling for meetings |
 
-### Local AI harnesses & MCP agent access
-- **Use the CLI agents you already pay for:** Automatically discovers and connects to **Claude Code**, **Codex**, **Cursor**, **Antigravity**, and **OpenCode** installed on your Mac — live model, reasoning-effort, and vision discovery with zero API-key middlemen.
-- **Built-in local MCP server (opt-in):** Expose your meeting transcripts, live in-progress meetings, thinking notes, and dictations over localhost (`127.0.0.1`) so your local AI agents can read exact recordings on demand (`Copy for agent` button on every card).
+> **Everything AI is opt-in and runs through your own harness.** Murmur never requires a Murmur AI plan, never holds your API keys, and never runs an agent unless you trigger it.
 
 ---
 
