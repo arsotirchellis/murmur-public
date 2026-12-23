@@ -42,6 +42,11 @@ Plug in your own coding harness (Claude Code, Codex, Cursor, Antigravity, or Ope
 Murmur is a native macOS app for **Apple Silicon (M1–M4)** built around four quiet voice workflows — backed by local, GPU-accelerated speech and speaker models running strictly on your Mac, plus **bring-your-own coding harness AI** whenever you want structured notes, cleanup, or rewrites without paying for another AI subscription.
 
 ### Plug in your own coding harness to unlock AI capabilities
+
+<p align="center">
+  <img src="assets/screenshots/ai-harnesses.png" alt="Murmur Settings — AI Harnesses automatic discovery for Claude Code, Codex, Antigravity, OpenCode, and Cursor" width="100%" />
+</p>
+
 - **Bring the agent you already pay for — zero API keys or extra subscriptions:** Out of the box, Murmur records, transcribes, labels speakers, and dictates 100% offline. Plug in any local coding harness installed on your Mac — **Claude Code**, **Codex**, **Cursor**, **Antigravity**, or **OpenCode** — and Murmur detects it automatically using your existing CLI sign-in, with live model, reasoning-effort, and vision discovery (no hardcoded menus, no path hunting).
 - **Unlock AI across every workflow (always on demand, never automatic):**
   - **Meeting Notes** — turn any speaker-labelled transcript (plus mid-meeting screen snapshots on vision-capable models) into structured summaries, key decisions, and action items.
