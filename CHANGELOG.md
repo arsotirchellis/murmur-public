@@ -3,6 +3,13 @@
 All notable public releases of **Murmur** for macOS (Apple Silicon, macOS 14.4+).
 Download the latest notarized build from [Releases](https://github.com/arsotirchellis/murmur-public/releases/latest).
 
+## [0.3.0] — 2026-12-24
+
+- **In-app automatic updates:** Official notarized Murmur builds now check public GitHub Releases on launch and every six hours, download signed updates quietly in the background, and show a compact **Upgrade** / **Restart** row directly above **Version Updates** alongside a status card with manual check and GitHub release notes. Upgrades are blocked while recording, dictating, transcribing, or labelling speakers so active work is never interrupted.
+- **Guided 3-step first-run onboarding:** Welcome to Murmur now fills a regular, draggable macOS window in both dark and light appearances with three calm steps: Voice & Speech (starting your local model download in a pinned footer bar), AI Harness & MCP (one-click selection from installed coding harnesses plus copyable MCP connect commands), and optional Screen Snapshots & Context gated until downloads settle so macOS never asks to Quit & Reopen mid-download.
+- **Explore features you don't use:** A quiet **Explore features** button in the bottom-left sidebar surfaces optional capabilities that are currently off — AI harnesses, Agent Access (MCP), screen snapshots and context, dictation rewrite, automatic meeting notes, call detection, speaker labels, launch at login, custom vocabulary, and Apple Voice Memos import — with inline setup, individual dismissal, a Hide option, and a restore control in **Settings → General**.
+- **Automatic model download recovery:** Speech and speaker model downloads interrupted by a quit or restart automatically resume on the next launch using HTTP Range transfer and SHA-256 verification before activation, while explicit Pause preserves partial downloads for manual resume.
+
 ## [0.2.1] — 2026-12-23
 
 - **Permanent `Murmur.dmg` download link:** The signed and notarized macOS installer is now always published as `Murmur.dmg` so `releases/latest/download/Murmur.dmg` stays stable across updates, while the updater archive stays versioned (`Murmur-0.2.1-arm64.zip`).

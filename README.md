@@ -122,7 +122,8 @@ Choose different models per mode (Meetings, Thinking Notes, Dictation) with tran
 1. Download the latest signed & notarized installer:
    **[Murmur.dmg](https://github.com/arsotirchellis/murmur-public/releases/latest/download/Murmur.dmg)**
 2. Open `Murmur.dmg` and drag **Murmur** into **Applications**.
-3. Launch **Murmur** — it is Developer ID signed and Apple notarized, so it opens cleanly with a double-click. On first launch, the guided setup walks you through Microphone access and downloading your local speech model.
+3. Launch **Murmur** — it is Developer ID signed and Apple notarized, so it opens cleanly with a double-click. On first launch, the 3-step guided setup walks you through Microphone access, downloading your local speech model (with automatic resume if interrupted), optionally connecting an installed coding harness or local MCP server while it downloads, and optional Screen Recording permissions.
+4. **Automatic updates:** Official notarized builds check public GitHub Releases automatically, download signed updates quietly in the background, and let you apply them with one click from the sidebar — never interrupting an active recording, dictation, or transcription. *(Upgrading from v0.2.1 or earlier requires one manual DMG install to gain the built-in updater.)*
 
 ### Verify your download (optional)
 
