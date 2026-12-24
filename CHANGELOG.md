@@ -3,6 +3,10 @@
 All notable public releases of **Murmur** for macOS (Apple Silicon, macOS 14.4+).
 Download the latest notarized build from [Releases](https://github.com/arsotirchellis/murmur-public/releases/latest).
 
+## [0.3.1] — 2026-12-24
+
+- **Automatic update checks on reopen and wake:** Murmur now checks for new releases automatically when you reopen or focus the window or wake your Mac from sleep (throttled to once per hour, or 5 minutes after an offline check, with a 5-second settle delay on wake), alongside the existing launch and 6-hour periodic checks.
+
 ## [0.3.0] — 2026-12-24
 
 - **In-app automatic updates:** Official notarized Murmur builds now check public GitHub Releases on launch and every six hours, download signed updates quietly in the background, and show a compact **Upgrade** / **Restart** row directly above **Version Updates** alongside a status card with manual check and GitHub release notes. Upgrades are blocked while recording, dictating, transcribing, or labelling speakers so active work is never interrupted.
