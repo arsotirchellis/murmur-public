@@ -3,6 +3,14 @@
 All notable public releases of **Murmur** for macOS (Apple Silicon, macOS 14.4+).
 Download the latest notarized build from [Releases](https://github.com/arsotirchellis/murmur-public/releases/latest).
 
+## [0.4.0] — 2026-12-29
+
+- **Solo Left and Right Option dictation shortcuts:** Bind **Left ⌥ Option** or **Right ⌥ Option** on its own for both **Toggle** (tap once to start, tap again to finish) and **Hold to speak** — even using one Option key for toggle and the other for hold simultaneously. Clean tap detection ignores `⌥+Arrow`, `⌥+Backspace`, `⌥+Click`, accented typing, and undecided holds, tracks physical Left/Right keycodes reliably on external USB keyboards, and shows an inline guided setup card whenever Accessibility access is needed.
+- **Grok Build AI harness:** Upgraded Cursor support to **Grok Build** (`grok` CLI with live model discovery, `grok login`, and `grok mcp add`) while transparently falling back to legacy `cursor-agent` installs and migrating saved Cursor settings automatically.
+- **Floating permission guide & instant Re-check:** Opening System Settings for Accessibility or Screen Recording docks a quiet, non-activating guide beside System Settings — with a draggable Murmur tile on macOS < 27.3 and calm two-step **System & App Protection Override** guidance on macOS 27.3+ — that auto-dismisses and refreshes Murmur the moment access is granted. Clicking **Re-check** shows live **Checking…** feedback and bypasses the status cache.
+- **Stay visible in Command+Tab and the Dock:** Fixed an Electron macOS quirk where floating HUD panels converted Murmur into a background-only accessory app at startup, hiding open windows from `⌘+Tab` and the Dock. Murmur now behaves like a normal macOS window while keeping floating pills non-activating over full-screen Spaces and staying alive in the menu bar when closed.
+- **Guided Auto-paste onboarding, universal MCP prompt & UI polish:** Step 3 of guided onboarding lets you grant Auto-paste & Rewrite (Accessibility) immediately while speech models download and surfaces it in **Explore features** if skipped. Agent Access leads with a copy-paste **Prompt for any agent**, Explore status messages float cleanly without shifting layout, and the sidebar active-model chip aligns with Settings.
+
 ## [0.3.1] — 2026-12-24
 
 - **Automatic update checks on reopen and wake:** Murmur now checks for new releases automatically when you reopen or focus the window or wake your Mac from sleep (throttled to once per hour, or 5 minutes after an offline check, with a 5-second settle delay on wake), alongside the existing launch and 6-hour periodic checks.

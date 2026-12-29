@@ -69,7 +69,7 @@ Murmur is a native macOS app for **Apple Silicon (M1–M4)** built around four q
   <img src="assets/screenshots/dictation.png" alt="Murmur Push-to-Talk Dictation history and latency metrics" width="100%" />
 </p>
 
-- **Speak anywhere on macOS:** Press your global shortcut (default `⌥ Space`, or hold-to-speak) in any app, speak into the compact floating pill, and have your words transcribed locally in under a second and pasted straight at your cursor. Press `esc` to cancel.
+- **Speak anywhere on macOS:** Press your global shortcut (default `⌥ Space`, or solo **Left / Right `⌥ Option`** for tap-to-toggle or hold-to-speak — even using one Option key for toggle and the other for hold at the same time) in any app, speak into the compact floating pill, and have your words transcribed locally in under a second and pasted straight at your cursor. Press `esc` to cancel.
 - **AirPods-aware Pause mode:** Optionally pauses your music while you dictate, waits for Bluetooth headsets to switch back from call mode (HFP) to hi-fi stereo (A2DP) before resuming playback, and never starts music if nothing was playing.
 - **Rewrite & cleanup passes:** Optional AI rewrite pass for dictations plus customizable global **Rewrite** shortcuts that transform selected text in place.
 
@@ -110,7 +110,7 @@ Choose different models per mode (Meetings, Thinking Notes, Dictation) with tran
 | --- | --- | --- |
 | **Microphone** | Yes | Records your voice for meetings, thinking notes, and dictation. |
 | **System Audio** | Optional (meetings) | Captures remote call participants natively via Core Audio process tap. |
-| **Accessibility** | Optional (dictation / rewrite) | Synthesizes `⌘V` / `⌘C` to paste dictation at your cursor or rewrite selected text. Text is always copied to the clipboard even without it. |
+| **Accessibility** | Optional (dictation / rewrite) | Synthesizes `⌘V` / `⌘C` to paste dictation at your cursor or rewrite selected text, and enables solo Left/Right `⌥ Option` shortcuts. Guided in-app setup helps grant access; text is always copied to the clipboard even without it. |
 | **Screen Recording** | Optional (snapshots) | Requested only if you press the camera button on the REC pill or enable screen-context shots. Never needed for audio. |
 
 ---
