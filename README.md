@@ -8,7 +8,7 @@
 <br />
 It listens, it writes, it stays out of the way — nothing leaves your Mac.
 <br />
-Plug in your own coding harness (Claude Code, Codex, Cursor, Antigravity, or OpenCode) to unlock AI notes, rewrites, and MCP access with no extra subscription.
+Plug in your own coding harness (Claude Code, Codex, Grok Build, Antigravity, or OpenCode) to unlock AI notes, rewrites, and MCP access with no extra subscription.
 
 <p>
   <a href="https://github.com/arsotirchellis/murmur-public/releases/latest">
@@ -44,10 +44,10 @@ Murmur is a native macOS app for **Apple Silicon (M1–M4)** built around four q
 ### Plug in your own coding harness to unlock AI capabilities
 
 <p align="center">
-  <img src="assets/screenshots/ai-harnesses.png" alt="Murmur Settings — AI Harnesses automatic discovery for Claude Code, Codex, Antigravity, OpenCode, and Cursor" width="100%" />
+  <img src="assets/screenshots/ai-harnesses.png" alt="Murmur Settings — AI Harnesses automatic discovery for Claude Code, Codex, Antigravity, OpenCode, and Grok Build" width="100%" />
 </p>
 
-- **Bring the agent you already pay for — zero API keys or extra subscriptions:** Out of the box, Murmur records, transcribes, labels speakers, and dictates 100% offline. Plug in any local coding harness installed on your Mac — **Claude Code**, **Codex**, **Cursor**, **Antigravity**, or **OpenCode** — and Murmur detects it automatically using your existing CLI sign-in, with live model, reasoning-effort, and vision discovery (no hardcoded menus, no path hunting).
+- **Bring the agent you already pay for — zero API keys or extra subscriptions:** Out of the box, Murmur records, transcribes, labels speakers, and dictates 100% offline. Plug in any local coding harness installed on your Mac — **Claude Code**, **Codex**, **Grok Build**, **Antigravity**, or **OpenCode** — and Murmur detects it automatically using your existing CLI sign-in, with live model, reasoning-effort, and vision discovery (no hardcoded menus, no path hunting).
 - **Unlock AI across every workflow (always on demand, never automatic):**
   - **Meeting Notes** — turn any speaker-labelled transcript (plus mid-meeting screen snapshots on vision-capable models) into structured summaries, key decisions, and action items.
   - **Thinking Notes refinement** — reshape rough spoken brain dumps into clean bullets, specs, or drafts while preserving the immutable original.
