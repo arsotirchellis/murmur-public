@@ -11,8 +11,8 @@ body:
     id: murmur-version
     attributes:
       label: Murmur version
-      description: Found in Settings → About (e.g. 0.2.1)
-      placeholder: "0.2.1"
+      description: Found in Settings → About (e.g. 0.4.0)
+      placeholder: "0.4.0"
     validations:
       required: true
   - type: input

@@ -10,7 +10,7 @@ Security fixes are shipped for the latest published release on [GitHub Releases]
 
 Please **do not** report security or privacy vulnerabilities in a public GitHub issue.
 
-Instead, report them privately via [GitHub Private Vulnerability Reporting](https://github.com/arsotirchellis/murmur-public/security/advisories/new) (if enabled) or by emailing `arsotirchellis@gmail.com` with:
+Instead, report them privately via [GitHub Private Vulnerability Reporting](https://github.com/arsotirchellis/murmur-public/security/advisories/new) with:
 
 - The affected Murmur version and macOS version
 - A clear description of the issue and potential impact

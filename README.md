@@ -22,6 +22,8 @@ Plug in your own coding harness (Claude Code, Codex, Grok Build, Antigravity, or
 <p>
   <strong><a href="https://github.com/arsotirchellis/murmur-public/releases/latest/download/Murmur.dmg">Download Murmur.dmg</a></strong>
   &nbsp;·&nbsp;
+  <a href="https://murmur.coastorbit.com/">Website</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/arsotirchellis/murmur-public/releases">All Releases</a>
   &nbsp;·&nbsp;
   <a href="CHANGELOG.md">Changelog</a>
@@ -122,7 +124,7 @@ Choose different models per mode (Meetings, Thinking Notes, Dictation) with tran
 1. Download the latest signed & notarized installer:
    **[Murmur.dmg](https://github.com/arsotirchellis/murmur-public/releases/latest/download/Murmur.dmg)**
 2. Open `Murmur.dmg` and drag **Murmur** into **Applications**.
-3. Launch **Murmur** — it is Developer ID signed and Apple notarized, so it opens cleanly with a double-click. On first launch, the 3-step guided setup walks you through Microphone access, downloading your local speech model (with automatic resume if interrupted), optionally connecting an installed coding harness or local MCP server while it downloads, and optional Screen Recording permissions.
+3. Launch **Murmur** — it is Developer ID signed and Apple notarized, so it opens cleanly with a double-click. On first launch, the 3-step guided setup walks you through Microphone access, downloading your local speech model (with automatic resume if interrupted), optionally connecting an installed coding harness or local MCP server while it downloads, and optional Auto-paste (Accessibility) and Screen Recording permissions.
 4. **Automatic updates:** Official notarized builds check public GitHub Releases automatically, download signed updates quietly in the background, and let you apply them with one click from the sidebar — never interrupting an active recording, dictation, or transcription. *(Upgrading from v0.2.1 or earlier requires one manual DMG install to gain the built-in updater.)*
 
 ### Verify your download (optional)
@@ -148,8 +150,8 @@ This repository hosts public releases, documentation, and issue tracking for Mur
 - **Have an idea or feature request?** [Open a feature request](https://github.com/arsotirchellis/murmur-public/issues/new?template=feature_request.yml)
 - **Security or privacy issue?** See [SECURITY.md](SECURITY.md)
 
-## Open source & third-party notices
+## License & third-party notices
 
-Murmur is distributed as proprietary macOS software and bundles several open-source engines and runtimes — including `whisper.cpp`, `CrispASR`, `NVIDIA NeMo-Speech.cpp`, `transcribe.cpp`, `Silero VAD`, `Electron`, and an unmodified static build of **FFmpeg 9.1 (GPL v3)**.
+Murmur is distributed as proprietary macOS software under [LICENSE](LICENSE) (free for personal and commercial use) and bundles several open-source engines and runtimes — including `whisper.cpp`, `CrispASR`, `NVIDIA NeMo-Speech.cpp`, `transcribe.cpp`, `Silero VAD`, `Electron`, and an unmodified static build of **FFmpeg 9.1 (GPL v3)**.
 
 Complete component versions, upstream source links, and full license texts are listed in [THIRD_PARTY.md](THIRD_PARTY.md) and inside the app under **Settings → About → Open Source Acknowledgements**.

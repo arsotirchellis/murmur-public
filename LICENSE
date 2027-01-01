@@ -1,0 +1,37 @@
+Murmur Software License
+
+Copyright (c) 2026–2027 CoastOrbit. All rights reserved.
+
+1. Grant of License
+   You are granted a limited, non-exclusive, non-transferable, revocable
+   license to download, install, and use the compiled Murmur macOS application
+   ("Software") free of charge for personal or commercial use on Apple Silicon
+   Macs that you own or control.
+
+2. Restrictions
+   Except to the extent permitted by applicable law or required by the licenses
+   of bundled third-party open-source components (see Section 3), you may not:
+   - redistribute, sell, rent, lease, sublicense, or re-host the Software
+     binary or installer;
+   - modify, decompile, disassemble, or reverse engineer the Software; or
+   - remove or obscure copyright, trademark, or third-party license notices.
+
+3. Third-Party Open-Source Components
+   The Software bundles unmodified third-party open-source runtimes, libraries,
+   and models — including whisper.cpp (MIT), CrispASR (MIT), NVIDIA
+   NeMo-Speech.cpp (Apache-2.0), transcribe.cpp (MIT), Silero VAD (MIT),
+   Electron (MIT), and FFmpeg 9.1 (GNU General Public License v3). Each
+   third-party component remains governed by its own license, and nothing in
+   this agreement restricts your rights under those open-source licenses.
+   Complete component versions, upstream source links, and full license texts
+   are provided in THIRD_PARTY.md and the licenses/ directory (and inside the
+   app under Settings -> About -> Open Source Acknowledgements).
+
+4. Disclaimer of Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
